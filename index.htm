@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Crust Bakery</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family: Arial, sans-serif;
+background:#fff8f0;
+color:#3b2e2e;
+}
+
+header{
+text-align:center;
+background:linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+url("https://images.unsplash.com/photo-1509440159596-0249088772ff");
+background-size:cover;
+background-position:center;
+color:white;
+padding:80px 20px;
+}
+
+header h1{
+font-size:48px;
+letter-spacing:2px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:20px;
+font-style:italic;
+}
+
+nav{
+background:#e6b98b;
+display:flex;
+justify-content:center;
+gap:40px;
+padding:15px;
+font-weight:bold;
+box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+
+nav a{
+color:#3b2e2e;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#b35900;
+transform:scale(1.1);
+}
+
+main{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+section{
+margin-bottom:70px;
+}
+
+section h2{
+text-align:center;
+color:#b35900;
+margin-bottom:35px;
+font-size:32px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+article{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+transition:0.3s;
+text-align:center;
+}
+
+article:hover{
+transform:translateY(-6px);
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+article img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+article h3{
+margin:12px 0 5px 0;
+}
+
+article p{
+color:#b35900;
+font-weight:bold;
+margin-bottom:15px;
+}
+
+#contact{
+text-align:center;
+font-size:18px;
+}
+
+footer{
+text-align:center;
+background:#3b2e2e;
+color:white;
+padding:25px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Golden Crust Bakery</h1>
+<p>"Freshly Baked, Every Day."</p>
+</header>
+
+<nav>
+<a href="#breads">Breads</a>
+<a href="#pastries">Pastries</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="breads">
+<h2>Our Breads</h2>
+
+<div class="menu-grid">
+
+<article>
+<img src="https://www.onceuponachef.com/images/2020/03/Crusty-Bread-scaled.jpg">
+<h3>Rustic Bread Loaf</h3>
+<p>₱120</p>
+</article>
+
+<article>
+<img src="https://www.tastingtable.com/img/gallery/the-complete-history-of-sliced-bread/l-intro-1664463053.jpg">
+<h3>Sliced Bread</h3>
+<p>₱100</p>
+</article>
+
+<article>
+<img src="https://images.getrecipekit.com/20230728144103-md-100-whole-wheat-bread-11-1-of-1-scaled.jpg">
+<h3>Whole Grain Bread</h3>
+<p>₱80</p>
+</article>
+
+</div>
+</section>
+
+<section id="pastries">
+<h2>Our Pastries</h2>
+
+<div class="menu-grid">
+
+<article>
+<img src="https://parisbaguette.com/wp-content/uploads/2025/08/6eb3d3910b0c4edfa8661c7dbd2238c4.jpg">
+<h3>Assorted Pastries</h3>
+<p>₱75</p>
+</article>
+
+<article>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThtixVftBaAjhn2G2YoA48eMw6RoahqFVcAQ&s">
+<h3>Sweet Pastry Rolls</h3>
+<p>₱90</p>
+</article>
+
+<article>
+<img src="https://olivesnthyme.com/wp-content/uploads/2022/02/Mini-Chocolate-Chip-Muffins-9.jpg">
+<h3>Mini Muffins</h3>
+<p>₱60</p>
+</article>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>📞 0918 276 9012</p>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 Golden Crust Bakery | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
